@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0B8F65</color>
+    <color name="accent_lime">#C5FF3B</color>
+    <color name="primary_light">#E8F5EF</color>
+    <color name="lime_light">#F3FCE2</color>
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#75827B</color>
+    <color name="expense_red">#E05252</color>
+    <color name="income_green">#0B8F65</color>
+    <color name="divider">#EFEFEF</color>
+</resources>

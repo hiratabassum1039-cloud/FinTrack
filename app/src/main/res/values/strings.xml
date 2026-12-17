@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">FinTrack</string>
+    <string name="welcome">Welcome back!</string>
+    <string name="profile_initial">H</string>
+
+    <!-- Dashboard -->
+    <string name="total_balance">Total Balance</string>
+    <string name="balance_amount">Rs. 0</string>
+    <string name="balance_caption">Your available balance</string>
+
+    <!-- Income and Expenses -->
+    <string name="income">Income</string>
+    <string name="income_amount">+ Rs. 0</string>
+
+    <string name="expenses">Expenses</string>
+    <string name="expense_amount">- Rs. 0</string>
+
+    <!-- Transactions -->
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="see_all">See All</string>
+
+    <!-- Bottom Navigation -->
+    <string name="dashboard">Dashboard</string>
+    <string name="transactions">Transactions</string>
+    <string name="budgets">Budgets</string>
+    <string name="profile">Profile</string>
+
+    <!-- Demo Transaction Text -->
+    <string name="food_icon">🍔</string>
+    <string name="food">Food &amp; Dining</string>
+    <string name="food_expense">- Rs. 850</string>
+
+    <string name="salary_icon">💰</string>
+    <string name="salary">Monthly Salary</string>
+    <string name="salary_income">+ Rs. 50,000</string>
+
+    <string name="shopping_icon">🛍</string>
+    <string name="shopping">Shopping</string>
+    <string name="shopping_expense">- Rs. 2,500</string>
+
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+
+    <!-- Transaction Categories -->
+    <string-array name="transaction_categories">
+        <item>Food &amp; Dining</item>
+        <item>Shopping</item>
+        <item>Transport</item>
+        <item>Bills &amp; Utilities</item>
+        <item>Entertainment</item>
+        <item>Health</item>
+        <item>Education</item>
+        <item>Salary</item>
+        <item>Other</item>
+    </string-array>
+
+</resources>
