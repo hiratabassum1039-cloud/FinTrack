@@ -53,9 +53,7 @@ git clone https://github.com/hiratabassum1039-cloud/FinTrack.git
 3. Wait for Gradle synchronization to complete.
 4. Run the application on an Android emulator or physical device.
 
-## 📸 Screenshots
 
-App screenshots will be added here.
 
 ## 🔮 Future Enhancements
 
